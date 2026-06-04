@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IP firewall — web mock</title>
+  <link rel="stylesheet" href="../../assets/web-mock.css" />
+</head>
+<body class="web-body">
+  <nav class="web-nav">
+    <span class="web-logo">MARATHON</span>
+    <a>Clients</a><a>Cloud Options</a><a>Settings</a><a>Sessions</a><a class="active">IP Firewall</a>
+    <span class="right"><a>Logout</a></span>
+  </nav>
+  <div class="web-main">
+    <h1 class="web-h1">IP Firewall</h1>
+    <div class="web-toolbar">
+      <input class="web-input" placeholder="192.168.1.105" value="192.168.1.105" />
+      <button class="web-btn secondary">Test IP</button>
+      <button class="web-btn">Allow IP</button>
+      <button class="web-btn danger">Block IP</button>
+    </div>
+    <div class="web-card">
+      <table class="web-table">
+        <thead><tr><th>IP Address</th><th>Status</th><th>Note</th><th></th></tr></thead>
+        <tbody>
+          <tr class="selected"><td>192.168.1.105</td><td><span class="pill green">Allowed</span></td><td>Office gateway</td><td><button class="web-btn danger sm">Block</button></td></tr>
+          <tr><td>203.0.113.44</td><td><span class="pill red">Blocked</span></td><td>Suspicious</td><td><button class="web-btn secondary sm">Allow</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

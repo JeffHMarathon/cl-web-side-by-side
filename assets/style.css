@@ -1,0 +1,270 @@
+/* Marathon side-by-side comparison gallery */
+
+:root {
+  --brand-teal: #00838f;
+  --win-chrome: #0078d4;
+  --win-title: #f0f0f0;
+  --win-face: #ece9d8;
+  --win-border: #a0a0a0;
+  --panel-bg: #f8fafc;
+  --text: #1e293b;
+  --muted: #64748b;
+  --placeholder-bg: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: var(--text);
+  background: var(--panel-bg);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--brand-teal);
+}
+
+header.site-header {
+  background: #fff;
+  border-bottom: 2px solid var(--brand-teal);
+  padding: 1rem 1.5rem;
+}
+
+header.site-header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+header.site-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+nav.breadcrumb {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+nav.breadcrumb a {
+  text-decoration: none;
+}
+
+nav.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.landing-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+
+.card:hover {
+  border-color: var(--brand-teal);
+  box-shadow: 0 4px 12px rgba(0, 131, 143, 0.12);
+}
+
+.card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+  color: var(--brand-teal);
+}
+
+.card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.comparison {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.comparison-header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #e2e8f0;
+  background: #fafbfc;
+}
+
+.comparison-header h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.1rem;
+}
+
+.comparison-header .meta {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.comparison-header .meta code {
+  font-size: 0.78rem;
+  background: #f1f5f9;
+  padding: 0.1em 0.35em;
+  border-radius: 3px;
+}
+
+.comparison-panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+@media (max-width: 900px) {
+  .comparison-panels {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  padding: 1rem;
+  border-right: 1px solid #e2e8f0;
+  min-height: 200px;
+}
+
+.panel:last-child {
+  border-right: none;
+}
+
+@media (max-width: 900px) {
+  .panel {
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .panel:last-child {
+    border-bottom: none;
+  }
+}
+
+.panel-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.panel-label.windows::before {
+  content: '◼ ';
+  color: var(--win-chrome);
+}
+
+.panel-label.web::before {
+  content: '◼ ';
+  color: var(--brand-teal);
+}
+
+.panel img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+}
+
+.panel .win-mock-frame {
+  width: 100%;
+  min-height: 320px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background: #1a3a5c;
+}
+
+.panel .web-mock-frame {
+  width: 100%;
+  min-height: 320px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  background: #f9fafb;
+}
+
+.panel .img-placeholder {
+  background: var(--placeholder-bg);
+  border: 2px dashed #94a3b8;
+  border-radius: 4px;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.panel .img-placeholder strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.comparison-notes {
+  padding: 0.75rem 1.25rem 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-top: 1px solid #e2e8f0;
+  background: #fafbfc;
+}
+
+.comparison-notes ul {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.toc {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.toc h2 {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+}
+
+.toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.toc a {
+  text-decoration: none;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+footer.site-footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}

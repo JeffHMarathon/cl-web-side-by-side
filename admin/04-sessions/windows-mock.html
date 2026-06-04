@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sessions mock</title>
+  <link rel="stylesheet" href="../../assets/windows-mock.css" />
+</head>
+<body class="wm-body">
+  <div class="wm-desktop">
+    <div class="wm-window wm-w665">
+      <div class="wm-titlebar">
+        <span class="wm-icon"></span>
+        <span class="wm-caption">Active Sessions (representative)</span>
+        <span class="wm-buttons"><span class="wm-btn-chrome">×</span></span>
+      </div>
+      <div class="wm-client">
+        <div class="wm-list-wrap" style="max-height:160px">
+          <table class="wm-list">
+            <thead>
+              <tr><th>Server Name</th><th>User Name</th><th>Session State</th><th>Session ID</th><th>Client</th></tr>
+            </thead>
+            <tbody>
+              <tr class="selected"><td>TS-PROD-01</td><td>jsmith</td><td>Active</td><td>48291</td><td>ACME</td></tr>
+              <tr><td>TS-PROD-01</td><td>mwilson</td><td>Active</td><td>48295</td><td>SAMPLE</td></tr>
+              <tr><td>TS-PROD-02</td><td>admin</td><td>Disc</td><td>48102</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="wm-toolbar">
+          <button type="button" class="wm-btn wm-sm">Close</button>
+          <button type="button" class="wm-btn wm-sm">Refresh</button>
+          <button type="button" class="wm-btn wm-sm">Disconnect</button>
+        </div>
+        <span class="wm-badge">MSC Clients toolbar · Web uses MSCCS /mscCS</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

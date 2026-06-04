@@ -1,0 +1,58 @@
+[
+  {
+    "id": "00-staff-password",
+    "title": "Staff password gate",
+    "legacy": "MSCClient002 — WINDOW('Password')",
+    "webRoute": "/login",
+    "webComponent": "app/(auth)/login/page.tsx"
+  },
+  {
+    "id": "01-clients-list",
+    "title": "Client list",
+    "legacy": "MSCClient004 — WINDOW('MSC Clients')",
+    "webRoute": "/clients",
+    "webComponent": "app/(main)/clients/page.tsx"
+  },
+  {
+    "id": "02-client-settings",
+    "title": "Client settings (detail)",
+    "legacy": "MSCClient067 — client maintenance form",
+    "webRoute": "/clients/[shortName]/settings",
+    "webComponent": "app/(main)/clients/[shortName]/settings/page.tsx"
+  },
+  {
+    "id": "03-cloud-options",
+    "title": "Cloud options",
+    "legacy": "MSCClient045 — WINDOW('Cloud Options')",
+    "webRoute": "/cloud-options",
+    "webComponent": "app/(main)/cloud-options/page.tsx"
+  },
+  {
+    "id": "04-sessions",
+    "title": "Sessions",
+    "legacy": "MSCClient — Sessions button / session browse",
+    "webRoute": "/sessions",
+    "webComponent": "app/(main)/sessions/page.tsx"
+  },
+  {
+    "id": "05-ip-firewall",
+    "title": "IP firewall",
+    "legacy": "MSCClient087 — WINDOW('IP Firewall')",
+    "webRoute": "/ip-firewall",
+    "webComponent": "app/(main)/ip-firewall/page.tsx"
+  },
+  {
+    "id": "06-client-links",
+    "title": "Client links",
+    "legacy": "MSCClient044 — Client Links",
+    "webRoute": "/clients/[shortName]/links",
+    "webComponent": "clients/[shortName]/links/page.tsx"
+  },
+  {
+    "id": "07-settings",
+    "title": "File settings (global)",
+    "legacy": "MSCClient098 — File Settings",
+    "webRoute": "/settings",
+    "webComponent": "settings/page.tsx (MSCSET)"
+  }
+]

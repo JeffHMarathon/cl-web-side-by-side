@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Administration — Windows vs Web</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Administration comparison</h1>
+    <p><code>MSCClientV5</code> (Clarion mock) ↔ Next.js <code>(main)</code> (web mock)</p>
+  </header>
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / Administration · <a href="../MOCKS.md">Mock guide</a></nav>
+
+  <main>
+    <div class="toc">
+      <h2>Comparisons</h2>
+      <ol>
+        <li><a href="#00-staff-password">Staff password gate</a></li>
+        <li><a href="#01-clients-list">Client list</a></li>
+        <li><a href="#02-client-settings">Client settings</a></li>
+        <li><a href="#03-cloud-options">Cloud options</a></li>
+        <li><a href="#04-sessions">Sessions</a></li>
+        <li><a href="#05-ip-firewall">IP firewall</a></li>
+        <li><a href="#06-client-links">Client links</a></li>
+        <li><a href="#07-settings">Global settings</a></li>
+      </ol>
+    </div>
+
+    <section class="comparison" id="00-staff-password">
+      <div class="comparison-header">
+        <h2>0. Staff password gate</h2>
+        <p class="meta">Legacy: <code>MSCClient002</code> · Web: <code>/login</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:200px" src="00-staff-password/windows-mock.html" title="Staff password (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:200px" src="00-staff-password/web-mock.html" title="Staff login (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="01-clients-list">
+      <div class="comparison-header">
+        <h2>1. Client list</h2>
+        <p class="meta">Legacy: <code>MSCClient004</code> · Web: <code>/clients</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:300px" src="01-clients-list/windows-mock.html" title="MSC Clients (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:300px" src="01-clients-list/web-mock.html" title="Clients (web)"></iframe>
+        </div>
+      </div>
+      <div class="comparison-notes">
+        <ul>
+          <li>Full MSCCL browse columns from FORMAT string in source.</li>
+          <li>Web: searchable grid, filters, Run Portal, disable client.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="comparison" id="02-client-settings">
+      <div class="comparison-header">
+        <h2>2. Client settings</h2>
+        <p class="meta">Legacy: <code>MSCClient067</code> · Web: <code>/clients/[shortName]/settings</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:380px" src="02-client-settings/windows-mock.html" title="Client settings (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:380px" src="02-client-settings/web-mock.html" title="Client settings (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="03-cloud-options">
+      <div class="comparison-header">
+        <h2>3. Cloud options</h2>
+        <p class="meta">Legacy: <code>MSCClient045</code> · Web: <code>/cloud-options</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:400px" src="03-cloud-options/windows-mock.html" title="Cloud options (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:400px" src="03-cloud-options/web-mock.html" title="Cloud options (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="04-sessions">
+      <div class="comparison-header">
+        <h2>4. Sessions</h2>
+        <p class="meta">Legacy: MSC Clients toolbar · Web: <code>/sessions</code> (MSCCS)</p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:260px" src="04-sessions/windows-mock.html" title="Sessions (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:260px" src="04-sessions/web-mock.html" title="Sessions (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="05-ip-firewall">
+      <div class="comparison-header">
+        <h2>5. IP firewall</h2>
+        <p class="meta">Legacy: <code>MSCClient087</code> · Web: <code>/ip-firewall</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:220px" src="05-ip-firewall/windows-mock.html" title="IP firewall (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:220px" src="05-ip-firewall/web-mock.html" title="IP firewall (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="06-client-links">
+      <div class="comparison-header">
+        <h2>6. Client links</h2>
+        <p class="meta">Legacy: <code>MSCClient044</code> · Web: <code>/clients/[shortName]/links</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:260px" src="06-client-links/windows-mock.html" title="Client links (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:260px" src="06-client-links/web-mock.html" title="Client links (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="07-settings">
+      <div class="comparison-header">
+        <h2>7. Global settings</h2>
+        <p class="meta">Legacy: <code>MSCClient098 — File Settings</code> · Web: <code>/settings</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:380px" src="07-settings/windows-mock.html" title="File settings (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:380px" src="07-settings/web-mock.html" title="Settings (web)"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">HTML mocks from Clarion WINDOW defs + Next.js page structure · Replace any panel with a real screenshot if needed</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marathon — Windows vs Web</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Marathon — Windows vs Web</h1>
+    <p>Side-by-side demonstration: legacy desktop (mock) and current web application (screenshot).</p>
+  </header>
+
+  <main>
+    <p>
+      Choose a comparison set. Each page pairs a <strong>representative Windows mock</strong>
+      (from Clarion source) with a <strong>web mock</strong> (from the Next.js page structure).
+      Both panels are live HTML, so the gallery is complete with no manual screenshots required.
+    </p>
+
+    <div class="landing-cards">
+      <a class="card" href="admin/index.html">
+        <h2>Administration</h2>
+        <p>
+          <code>MSCClientV5</code> desktop ↔ Next.js <code>(main)</code> routes:
+          clients, cloud options, sessions, IP firewall, and related staff tools.
+        </p>
+      </a>
+      <a class="card" href="client-portal/index.html">
+        <h2>Client portal</h2>
+        <p>
+          <code>MSCDocument</code> desktop ↔ Next.js <code>(portal)/[shortName]</code>:
+          launcher, documents, connect, tag files, and customer-facing flows.
+        </p>
+      </a>
+    </div>
+
+    <p style="margin-top: 2rem; font-size: 0.9rem; color: var(--muted);">
+      See <a href="README.md">README.md</a> for capture instructions and folder layout.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    Windows panels: Clarion-sourced mocks · Web panels: Next.js-structure mocks · swap in real screenshots anytime
+  </footer>
+</body>
+</html>

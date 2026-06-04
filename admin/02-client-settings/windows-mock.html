@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Client maintenance mock</title>
+  <link rel="stylesheet" href="../../assets/windows-mock.css" />
+  <style>
+    .wm-two-col { display: grid; grid-template-columns: 235px 1fr; gap: 8px; }
+    .wm-two-col .wm-group { font-size: 10px; }
+    .wm-two-col .wm-field label { min-width: 88px; font-size: 10px; }
+    .wm-two-col .wm-entry { min-width: 60px; font-size: 10px; height: 16px; }
+  </style>
+</head>
+<body class="wm-body">
+  <div class="wm-desktop">
+    <div class="wm-window wm-w509" style="width:509px">
+      <div class="wm-titlebar">
+        <span class="wm-icon"></span>
+        <span class="wm-caption">Client Options — ACME</span>
+        <span class="wm-buttons"><span class="wm-btn-chrome">×</span></span>
+      </div>
+      <div class="wm-client">
+        <div class="wm-two-col">
+          <fieldset class="wm-group">
+            <span class="wm-group-label">Main Settings</span>
+            <div class="wm-field"><label>Business Name:</label><input class="wm-entry" value="Acme Insurance LLC" /></div>
+            <div class="wm-field"><label>Business Name 2:</label><input class="wm-entry" value="" /></div>
+            <div class="wm-field"><label>Short Name:</label><input class="wm-entry wm-readonly" value="ACME" /></div>
+            <div class="wm-field"><label>Activation Date:</label><input class="wm-entry" value="01/15/20" /></div>
+            <div class="wm-field"><label>Days Of Grace:</label><input class="wm-entry" value="7" style="width:40px" /></div>
+            <div class="wm-field"><label>System Type:</label><input class="wm-entry" value="Agency" /></div>
+            <div class="wm-field"><label>System Level:</label><input class="wm-entry" value="30" /></div>
+            <div class="wm-field"><label>Documents:</label><input class="wm-entry" value="Yes" /></div>
+            <label class="wm-check" style="margin-top:8px"><input type="checkbox" /> Disable This Client</label>
+          </fieldset>
+          <div>
+            <fieldset class="wm-group">
+              <span class="wm-group-label">System Options</span>
+              <label class="wm-check"><input type="checkbox" checked /> Backup Expected</label>
+              <fieldset class="wm-radio-group" style="margin-top:6px">
+                <span class="wm-group-label">Backup Type</span>
+                <label><input type="radio" name="bt" checked /> gomarathon.biz (cloud)</label>
+                <label><input type="radio" name="bt" /> Daily Backup</label>
+                <label><input type="radio" name="bt" /> Other</label>
+              </fieldset>
+              <div class="wm-field" style="margin-top:6px"><label>Last Backup:</label><input class="wm-entry" value="04/01/26" /></div>
+            </fieldset>
+            <fieldset class="wm-group" style="margin-top:6px">
+              <span class="wm-group-label">Cloud</span>
+              <div class="wm-field"><label>Client Portal Name:</label><input class="wm-entry" value="ACME" /></div>
+              <div class="wm-field"><label>TSPlus Portal:</label><input class="wm-entry" value="https://…" style="width:160px" /></div>
+            </fieldset>
+          </div>
+        </div>
+        <div class="wm-footer-btns">
+          <button type="button" class="wm-btn wm-sm">Close</button>
+          <button type="button" class="wm-btn wm-sm">Backup Log</button>
+          <button type="button" class="wm-btn wm-sm">Test AWS</button>
+          <button type="button" class="wm-btn wm-sm">Update Main Settings</button>
+        </div>
+        <span class="wm-badge">MSCClient067.clw · Client maintenance</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

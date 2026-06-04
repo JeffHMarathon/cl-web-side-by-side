@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Customer documents — web mock</title>
+  <link rel="stylesheet" href="../../assets/web-mock.css" />
+</head>
+<body class="web-body">
+  <nav class="web-nav">
+    <span class="web-logo">MARATHON</span>
+    <a>Connect Portal</a><a class="active">Documents</a><a>Signatures</a><a>Tag Files</a><a>Cloud Storage</a>
+    <span class="right"><span class="muted">John Smith</span><button class="web-btn danger sm">Log Out</button></span>
+  </nav>
+  <div class="web-subnav">
+    <span class="active">Customer Documents</span><span>Office Documents</span><span>Other Contact</span><span>Open Items</span>
+  </div>
+  <div class="web-main">
+    <div class="web-toolbar">
+      <button class="web-btn sm">View Document</button>
+      <button class="web-btn secondary sm">Document Detail</button>
+      <button class="web-btn secondary sm">Upload Document</button>
+      <button class="web-btn secondary sm">Attach Document…</button>
+      <label class="right muted"><input type="checkbox" /> Show all my documents</label>
+    </div>
+    <div class="web-card">
+      <table class="web-table">
+        <thead><tr><th>Description</th><th>Type</th><th>Entry Date</th><th>Pages</th></tr></thead>
+        <tbody>
+          <tr class="selected"><td>policy_declaration_2024.pdf</td><td>Policy</td><td>03/15/26</td><td>4</td></tr>
+          <tr><td>endorsement_auto.tif</td><td>Endorsement</td><td>02/28/26</td><td>2</td></tr>
+          <tr><td>id_card_scan.jpg</td><td>Identification</td><td>01/10/26</td><td>1</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="web-drop">Drag &amp; drop a document here to upload to this customer</div>
+  </div>
+</body>
+</html>

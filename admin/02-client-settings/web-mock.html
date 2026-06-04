@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Client settings — web mock</title>
+  <link rel="stylesheet" href="../../assets/web-mock.css" />
+</head>
+<body class="web-body">
+  <nav class="web-nav">
+    <span class="web-logo">MARATHON</span>
+    <a class="active">Clients</a><a>Cloud Options</a><a>Settings</a><a>Sessions</a>
+    <span class="right"><a>Logout</a></span>
+  </nav>
+  <div class="web-main">
+    <h1 class="web-h1">ACME — Settings</h1>
+    <div class="web-tabs">
+      <span class="active">Main</span><span>Cloud Options</span><span>Links</span><span>Sessions</span><span>Logs</span><span>IP Firewall</span>
+    </div>
+    <div class="web-grid">
+      <div class="web-card" style="padding:18px">
+        <h3 class="web-section-title">Main Settings</h3>
+        <div class="web-field"><label>Business Name</label><input class="web-input" value="Acme Insurance LLC" /></div>
+        <div class="web-field"><label>Short Name</label><input class="web-input" value="ACME" readonly /></div>
+        <div class="web-field"><label>Activation Date</label><input class="web-input" value="2020-01-15" /></div>
+        <div class="web-field"><label>System Level</label><input class="web-input" value="30 — Documents" /></div>
+        <label class="muted"><input type="checkbox" /> Disable this client</label>
+      </div>
+      <div class="web-card" style="padding:18px">
+        <h3 class="web-section-title">Cloud / Backup</h3>
+        <div class="web-field"><label>Client Portal Name</label><input class="web-input" value="ACME" /></div>
+        <div class="web-field"><label>Backup Type</label><input class="web-input" value="gomarathon.biz (cloud)" /></div>
+        <div class="web-field"><label>Last Backup</label><input class="web-input" value="2026-04-01" /></div>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <button class="web-btn secondary sm">Test AWS</button>
+          <button class="web-btn secondary sm">Backup Log</button>
+          <button class="web-btn sm">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

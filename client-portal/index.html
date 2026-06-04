@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Client portal — Windows vs Web</title>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Client portal comparison</h1>
+    <p><code>MSCDocument</code> / <code>MSCTag2S3</code> (Clarion mock) ↔ <code>(portal)/[shortName]</code> (web mock)</p>
+  </header>
+  <nav class="breadcrumb"><a href="../index.html">Home</a> / Client portal · <a href="../MOCKS.md">Mock guide</a></nav>
+
+  <main>
+    <div class="toc">
+      <h2>Comparisons</h2>
+      <ol>
+        <li><a href="#00-login">Login</a></li>
+        <li><a href="#01-start-page">Start Page (launcher)</a></li>
+        <li><a href="#02-portal-home">Portal home</a></li>
+        <li><a href="#03-customer-documents">Customer documents browse</a></li>
+        <li><a href="#04-documents-sections">Document sections map</a></li>
+        <li><a href="#05-connect-portal">Connect Portal</a></li>
+        <li><a href="#06-tag-files">Tag files (MSCTag2S3)</a></li>
+        <li><a href="#07-cloud-documents">Cloud documents (S3)</a></li>
+        <li><a href="#08-signatures">Signatures</a></li>
+        <li><a href="#09-office-documents">Office documents</a></li>
+        <li><a href="#10-open-items">Open items (pre-scan)</a></li>
+        <li><a href="#11-document-detail">Document detail</a></li>
+        <li><a href="#12-other-contact-picker">Other contact picker</a></li>
+      </ol>
+    </div>
+
+    <section class="comparison" id="00-login">
+      <div class="comparison-header">
+        <h2>0. Login</h2>
+        <p class="meta">Legacy: <code>MSCDocument002</code> · Web: portal login</p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:260px" src="00-login/windows-mock.html" title="Login (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:260px" src="00-login/web-mock.html" title="Login (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="01-start-page">
+      <div class="comparison-header">
+        <h2>1. Start Page (launcher)</h2>
+        <p class="meta">Legacy: <code>MSCDocument005 — Main_StartupWindow</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:340px" src="01-start-page/windows-mock.html" title="Start Page (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:340px" src="01-start-page/web-mock.html" title="Portal nav (web)"></iframe>
+        </div>
+      </div>
+      <div class="comparison-notes">
+        <ul>
+          <li>All launcher groups and buttons from <code>WINDOW('Start Page')</code>.</li>
+          <li>Web splits into top nav + feature cards + document sub-sections.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="comparison" id="02-portal-home">
+      <div class="comparison-header">
+        <h2>2. Portal home</h2>
+        <p class="meta">Web: <code>/portal/[shortName]</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:240px" src="02-portal-home/windows-mock.html" title="Portal home map (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:240px" src="02-portal-home/web-mock.html" title="Portal home (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="03-customer-documents">
+      <div class="comparison-header">
+        <h2>3. Customer documents browse</h2>
+        <p class="meta">Legacy: <code>MSCDocument051</code> · Web: <code>/documents</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:320px" src="03-customer-documents/windows-mock.html" title="Image Browse (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:320px" src="03-customer-documents/web-mock.html" title="Customer documents (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="04-documents-sections">
+      <div class="comparison-header">
+        <h2>4. Document sections map</h2>
+        <p class="meta"><code>portalDocsNav.ts</code> · <code>documentSections.ts</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:300px" src="04-documents-sections/windows-mock.html" title="Sections (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:300px" src="04-documents-sections/web-mock.html" title="Sections (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="05-connect-portal">
+      <div class="comparison-header">
+        <h2>5. Connect Portal</h2>
+        <p class="meta">Web: <code>/connect</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:240px" src="05-connect-portal/windows-mock.html" title="Connect (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:240px" src="05-connect-portal/web-mock.html" title="Connect (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="06-tag-files">
+      <div class="comparison-header">
+        <h2>6. Tag files</h2>
+        <p class="meta">Legacy: <code>MSCTag2S3002</code> · Web: <code>/tag-files</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:300px" src="06-tag-files/windows-mock.html" title="Bridge Upload (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:300px" src="06-tag-files/web-mock.html" title="Tag files (web)"></iframe>
+        </div>
+      </div>
+      <div class="comparison-notes">
+        <ul>
+          <li>Desktop auto-watches <code>Tagfile.tt2</code>; web supports manual upload (same S3 + INITC2 path).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="comparison" id="07-cloud-documents">
+      <div class="comparison-header">
+        <h2>7. Cloud documents (S3 browser)</h2>
+        <p class="meta">Legacy: <code>MSCDocument040</code> · Web: <code>/cloud-storage</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:320px" src="07-cloud-documents/windows-mock.html" title="Cloud documents (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:320px" src="07-cloud-documents/web-mock.html" title="Cloud storage (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="08-signatures">
+      <div class="comparison-header">
+        <h2>8. Signatures</h2>
+        <p class="meta">Legacy: <code>MSCDocument061 — Main_BridgeWindow</code> · Web: <code>/signatures</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:200px" src="08-signatures/windows-mock.html" title="Signature Upload (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:200px" src="08-signatures/web-mock.html" title="Signatures (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="09-office-documents">
+      <div class="comparison-header">
+        <h2>9. Office documents</h2>
+        <p class="meta">Legacy: <code>MSCDocument039</code> + <code>059</code> · Web: <code>/documents/office</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:340px" src="09-office-documents/windows-mock.html" title="Office documents (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:340px" src="09-office-documents/web-mock.html" title="Office documents (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="10-open-items">
+      <div class="comparison-header">
+        <h2>10. Open items (pre-scan)</h2>
+        <p class="meta">Legacy: <code>MSCDocument012</code> · Web: <code>/documents/open-items</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:280px" src="10-open-items/windows-mock.html" title="Open documents (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:280px" src="10-open-items/web-mock.html" title="Open items (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="11-document-detail">
+      <div class="comparison-header">
+        <h2>11. Document detail</h2>
+        <p class="meta">Legacy: <code>MSCDocument048</code> · Web: detail + actions</p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:320px" src="11-document-detail/windows-mock.html" title="Document detail (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:320px" src="11-document-detail/web-mock.html" title="Document detail (web)"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparison" id="12-other-contact-picker">
+      <div class="comparison-header">
+        <h2>12. Other contact picker</h2>
+        <p class="meta">Legacy: <code>MSCDocument008</code> + <code>059</code> · Web: <code>/documents/other-contact</code></p>
+      </div>
+      <div class="comparison-panels">
+        <div class="panel">
+          <div class="panel-label windows">Windows (Clarion mock)</div>
+          <iframe class="win-mock-frame" style="min-height:340px" src="12-other-contact-picker/windows-mock.html" title="Other contact (Windows)"></iframe>
+        </div>
+        <div class="panel">
+          <div class="panel-label web">Web (mock)</div>
+          <iframe class="web-mock-frame" style="min-height:340px" src="12-other-contact-picker/web-mock.html" title="Other contact (web)"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">HTML mocks from Clarion WINDOW defs + Next.js page structure · Replace any panel with a real screenshot if needed</footer>
+</body>
+</html>

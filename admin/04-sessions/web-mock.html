@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sessions — web mock</title>
+  <link rel="stylesheet" href="../../assets/web-mock.css" />
+</head>
+<body class="web-body">
+  <nav class="web-nav">
+    <span class="web-logo">MARATHON</span>
+    <a>Clients</a><a>Cloud Options</a><a>Settings</a><a class="active">Sessions</a>
+    <span class="right"><a>Logout</a></span>
+  </nav>
+  <div class="web-main">
+    <h1 class="web-h1">Sessions</h1>
+    <div class="web-toolbar">
+      <input class="web-input" placeholder="Search user..." />
+      <select class="web-select"><option>All states</option><option>Active</option><option>Disconnected</option></select>
+      <select class="web-select"><option>All servers</option></select>
+      <button class="web-btn secondary sm">Refresh</button>
+    </div>
+    <div class="web-card">
+      <table class="web-table">
+        <thead><tr><th>Server</th><th>User</th><th>State</th><th>Session ID</th><th>Client</th><th></th></tr></thead>
+        <tbody>
+          <tr class="selected"><td>TS-PROD-01</td><td>jsmith</td><td><span class="pill green">Active</span></td><td>48291</td><td>ACME</td><td><button class="web-btn danger sm">Disconnect</button></td></tr>
+          <tr><td>TS-PROD-01</td><td>mwilson</td><td><span class="pill green">Active</span></td><td>48295</td><td>SAMPLE</td><td><button class="web-btn danger sm">Disconnect</button></td></tr>
+          <tr><td>TS-PROD-02</td><td>admin</td><td><span class="pill">Disc</span></td><td>48102</td><td>—</td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

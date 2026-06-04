@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Document detail — web mock</title>
+  <link rel="stylesheet" href="../../assets/web-mock.css" />
+</head>
+<body class="web-body">
+  <nav class="web-nav">
+    <span class="web-logo">MARATHON</span>
+    <a>Connect Portal</a><a class="active">Documents</a><a>Signatures</a><a>Tag Files</a><a>Cloud Storage</a>
+    <span class="right"><span class="muted">John Smith</span><button class="web-btn danger sm">Log Out</button></span>
+  </nav>
+  <div class="web-main">
+    <div class="web-card" style="padding:18px;max-width:640px">
+      <h2 class="web-section-title">Document Detail</h2>
+      <div class="web-grid">
+        <div class="web-field"><label>Type</label><input class="web-input" value="Policy" readonly /></div>
+        <div class="web-field"><label>Pages</label><input class="web-input" value="4" readonly /></div>
+      </div>
+      <div class="web-field"><label>Description</label><input class="web-input" value="policy_declaration_2024.pdf" readonly /></div>
+      <div class="web-grid">
+        <div class="web-card" style="padding:14px">
+          <h3 class="web-section-title" style="font-size:13px">Entry Information</h3>
+          <p class="muted">Date / Seq.: 04/02/26<br>Time: 10:32:15<br>Terminal / Office / User: T01 / O01 / JSM</p>
+        </div>
+        <div class="web-card" style="padding:14px">
+          <h3 class="web-section-title" style="font-size:13px">Transfer Information</h3>
+          <p class="muted">Contact Type: CMCUST<br>Contact Code: CUST01<br>Sequence: 1 · Date: 04/02/26</p>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:12px">
+        <button class="web-btn secondary sm">Change</button>
+        <button class="web-btn secondary sm">Public File Access</button>
+        <button class="web-btn secondary sm">Send to Pre-Scan</button>
+        <button class="web-btn danger sm">Send to Junk</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cloud Options mock</title>
+  <link rel="stylesheet" href="../../assets/windows-mock.css" />
+  <style>
+    .wm-cloud-layout { display: grid; grid-template-columns: 1fr 125px; gap: 6px; }
+  </style>
+</head>
+<body class="wm-body">
+  <div class="wm-desktop">
+    <div class="wm-window wm-w679">
+      <div class="wm-titlebar">
+        <span class="wm-icon"></span>
+        <span class="wm-caption">Cloud Options</span>
+        <span class="wm-buttons"><span class="wm-btn-chrome">—</span><span class="wm-btn-chrome">□</span><span class="wm-btn-chrome">×</span></span>
+      </div>
+      <div class="wm-client">
+        <div class="wm-cloud-layout">
+          <div class="wm-list-wrap" style="max-height:280px">
+            <table class="wm-list">
+              <thead>
+                <tr><th>Event</th><th>Option</th><th>Database</th><th>Start Date</th><th>Result</th></tr>
+              </thead>
+              <tbody>
+                <tr class="selected"><td>TSPlus Publish</td><td>Cloud</td><td>ACME</td><td>04/02/26</td><td>OK</td></tr>
+                <tr><td>Update Program EXE</td><td>AllUsers</td><td>SAMPLE</td><td>04/01/26</td><td>Pending</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="wm-side-panel">
+            <fieldset class="wm-radio-group">
+              <span class="wm-group-label">User scope</span>
+              <label><input type="radio" name="u" checked /> This User</label>
+              <label><input type="radio" name="u" /> All Users</label>
+            </fieldset>
+            <fieldset class="wm-radio-group">
+              <span class="wm-group-label">Target</span>
+              <label><input type="radio" name="c" checked /> Cloud</label>
+              <label><input type="radio" name="c" /> Local</label>
+            </fieldset>
+            <fieldset class="wm-radio-group" style="max-height:140px;overflow:auto">
+              <span class="wm-group-label">Apply</span>
+              <label><input type="radio" name="a" /> TSPlus Publish</label>
+              <label><input type="radio" name="a" /> Update Program EXE</label>
+              <label><input type="radio" name="a" /> Backup Yes</label>
+              <label><input type="radio" name="a" /> Backup No</label>
+            </fieldset>
+            <button type="button" class="wm-btn" style="width:100%;margin-top:8px">Apply</button>
+          </div>
+        </div>
+        <div class="wm-toolbar">
+          <button type="button" class="wm-btn wm-sm">Close</button>
+          <button type="button" class="wm-btn wm-sm">Refresh</button>
+          <span style="margin-left:20px;font-size:11px">From Date: <input class="wm-entry" style="width:60px" value="03/01/26" /> To Date: <input class="wm-entry" style="width:60px" value="04/02/26" /></span>
+        </div>
+        <span class="wm-badge">MSCClient045.clw · Cloud Options</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

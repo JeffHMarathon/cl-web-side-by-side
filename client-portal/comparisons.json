@@ -1,0 +1,93 @@
+[
+  {
+    "id": "00-login",
+    "title": "Login",
+    "legacy": "MSCDocument002 — WINDOW('Login')",
+    "webRoute": "/portal/[shortName] (login)",
+    "webComponent": "portal session / login UI"
+  },
+  {
+    "id": "01-start-page",
+    "title": "Document launcher (Start Page)",
+    "legacy": "MSCDocument005 — Main_StartupWindow",
+    "webRoute": "/portal/[shortName] (top nav)",
+    "webComponent": "Portal home + portalDocsNav.ts TOP_NAV"
+  },
+  {
+    "id": "02-portal-home",
+    "title": "Portal home",
+    "legacy": "MSCDocument — login + launcher entry",
+    "webRoute": "/portal/[shortName]",
+    "webComponent": "app/(portal)/portal/[shortName]/page.tsx"
+  },
+  {
+    "id": "03-customer-documents",
+    "title": "Customer documents browse",
+    "legacy": "MSCDocument051 — Image Browse (FS_ImageAccountBrowseSource)",
+    "webRoute": "/portal/[shortName]/documents",
+    "webComponent": "DocumentBrowse + documents API"
+  },
+  {
+    "id": "04-documents-sections",
+    "title": "Documents — all sections",
+    "legacy": "Main_StartupWindow GROUP2 buttons",
+    "webRoute": "/portal/[shortName]/documents/*",
+    "webComponent": "DOCS_SECTIONS in portalDocsNav.ts"
+  },
+  {
+    "id": "05-connect-portal",
+    "title": "Connect Portal",
+    "legacy": "Marathon HTML5 / Connect launch",
+    "webRoute": "/portal/[shortName]/connect",
+    "webComponent": "app/(portal)/portal/[shortName]/connect/page.tsx"
+  },
+  {
+    "id": "06-tag-files",
+    "title": "Tag files",
+    "legacy": "MSCTag2S3 — tag file upload bridge",
+    "webRoute": "/portal/[shortName]/tag-files",
+    "webComponent": "tag-files page + tagfile API"
+  },
+  {
+    "id": "07-cloud-documents",
+    "title": "Marathon Cloud Documents",
+    "legacy": "MSCDocument040 — AWS_ViewDocumentFiles",
+    "webRoute": "/portal/[shortName]/cloud-storage",
+    "webComponent": "cloud-storage page + API"
+  },
+  {
+    "id": "08-signatures",
+    "title": "Signature Upload",
+    "legacy": "MSCDocument061 — Main_BridgeWindow",
+    "webRoute": "/portal/[shortName]/signatures",
+    "webComponent": "signatures page + upload API"
+  },
+  {
+    "id": "09-office-documents",
+    "title": "Office documents (two-step picker)",
+    "legacy": "MSCDocument039 + MSCDocument059",
+    "webRoute": "/portal/[shortName]/documents/office",
+    "webComponent": "office documents section"
+  },
+  {
+    "id": "10-open-items",
+    "title": "Open documents (pre-scan)",
+    "legacy": "MSCDocument012 — Open Documents",
+    "webRoute": "/portal/[shortName]/documents/open-items",
+    "webComponent": "open-items section"
+  },
+  {
+    "id": "11-document-detail",
+    "title": "Document detail",
+    "legacy": "MSCDocument048",
+    "webRoute": "documents detail / actions API",
+    "webComponent": "DocumentDetail + prescan/junk/attach"
+  },
+  {
+    "id": "12-other-contact-picker",
+    "title": "Other contact (category + item)",
+    "legacy": "MSCDocument008 + MSCDocument059",
+    "webRoute": "/portal/[shortName]/documents/other-contact",
+    "webComponent": "other-contact section"
+  }
+]

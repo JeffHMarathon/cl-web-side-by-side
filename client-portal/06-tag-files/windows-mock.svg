@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" role="img" aria-label="MSCTag2S3 mock">
+  <rect width="400" height="120" fill="#ece9d8"/>
+  <rect width="400" height="22" fill="#0078d4"/>
+  <text x="8" y="15" fill="#fff" font-family="Segoe UI" font-size="11">MSCTag2S3  Bridge Upload (mock)</text>
+  <text x="12" y="48" font-family="Segoe UI" font-size="9">Tray app watches Tagfile.tt2 � S3 � INITC2</text>
+  <text x="12" y="68" font-family="Segoe UI" font-size="9">Web: manual upload at /portal/[shortName]/tag-files</text>
+  <text x="12" y="88" font-family="Segoe UI" font-size="8" fill="#c00">Auto folder watch: desktop only (future agent)</text>
+</svg>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Clients — web mock</title>
+  <link rel="stylesheet" href="../../assets/web-mock.css" />
+</head>
+<body class="web-body">
+  <nav class="web-nav">
+    <span class="web-logo">MARATHON</span>
+    <a class="active">Clients</a>
+    <a>Cloud Options</a>
+    <a>Settings</a>
+    <a>Sessions</a>
+    <a>IP Firewall</a>
+    <a>Admin</a>
+    <span class="right"><a>Logout</a></span>
+  </nav>
+  <div class="web-main">
+    <div class="web-toolbar">
+      <h1 class="web-h1" style="margin:0">Clients</h1>
+      <div class="right">
+        <input class="web-input" placeholder="Search..." />
+        <button class="web-btn">Add New</button>
+      </div>
+    </div>
+    <div class="web-toolbar">
+      <label class="muted"><input type="checkbox" /> Show Disabled</label>
+      <select class="web-select"><option>All Systems</option></select>
+      <select class="web-select"><option>All Levels</option></select>
+      <select class="web-select"><option>All Backup Types</option></select>
+      <button class="web-btn secondary sm">Refresh</button>
+    </div>
+    <div class="web-card">
+      <table class="web-table">
+        <thead>
+          <tr><th>Business Name</th><th>Short Name</th><th>System</th><th>Cloud</th><th>Level</th><th>Activation</th><th>Version</th><th>Backup Date</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr class="selected"><td>Acme Insurance LLC</td><td>ACME</td><td>Marathon</td><td><span class="pill green">Yes</span></td><td>30</td><td>01/15/20</td><td>5.2.1</td><td>04/01/26</td><td><button class="web-btn secondary sm">Portal</button></td></tr>
+          <tr><td>Sample Broker Inc</td><td>SAMPLE</td><td>Marathon</td><td><span class="pill green">Yes</span></td><td>20</td><td>06/01/19</td><td>5.2.1</td><td><span style="color:#b45309">03/28/26</span></td><td><button class="web-btn secondary sm">Portal</button></td></tr>
+          <tr><td>North Coast Agency</td><td>NCOAST</td><td>Marathon</td><td><span class="pill">No</span></td><td>15</td><td>11/03/21</td><td>5.1.9</td><td>04/02/26</td><td><button class="web-btn secondary sm">Portal</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

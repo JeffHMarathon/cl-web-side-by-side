@@ -1,0 +1,3 @@
+# Capture `web.png`
+
+`http://localhost:3000/portal/SAMPLE/signatures` — 1280×800.

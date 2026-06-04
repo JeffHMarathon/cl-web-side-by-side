@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Document Detail mock</title>
+  <link rel="stylesheet" href="../../assets/windows-mock.css" />
+  <style>
+    .wm-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .wm-detail-grid .wm-group { font-size: 10px; }
+    .wm-detail-grid .wm-field label { min-width: 100px; font-size: 10px; }
+    .wm-detail-top .wm-field { margin-bottom: 4px; }
+  </style>
+</head>
+<body class="wm-body">
+  <div class="wm-desktop">
+    <div class="wm-window wm-w435">
+      <div class="wm-titlebar">
+        <span class="wm-icon"></span>
+        <span class="wm-caption">Document Detail</span>
+        <span class="wm-buttons"><span class="wm-btn-chrome">×</span></span>
+      </div>
+      <div class="wm-client">
+        <div class="wm-detail-top">
+          <div class="wm-field"><label>Type:</label><input class="wm-entry wm-readonly" style="width:320px" value="Policy" readonly /></div>
+          <div class="wm-field"><label>Description:</label><input class="wm-entry wm-readonly" style="width:320px" value="policy_declaration_2024.pdf" readonly /></div>
+          <div class="wm-field"><label>Pages:</label><input class="wm-entry" style="width:40px" value="4" readonly /></div>
+        </div>
+        <div class="wm-detail-grid" style="margin-top:8px">
+          <fieldset class="wm-group">
+            <span class="wm-group-label">Entry Information</span>
+            <div class="wm-field"><label>Date / Seq.:</label><input class="wm-entry" value="04/02/26" readonly /></div>
+            <div class="wm-field"><label>Time:</label><input class="wm-entry" value="10:32:15" readonly /></div>
+            <div class="wm-field"><label>Terminal / Office / User:</label>
+              <input class="wm-entry" style="width:36px" value="T01" readonly />
+              <input class="wm-entry" style="width:36px" value="O01" readonly />
+              <input class="wm-entry" style="width:36px" value="JSM" readonly />
+            </div>
+          </fieldset>
+          <fieldset class="wm-group">
+            <span class="wm-group-label">Transfer Information</span>
+            <div class="wm-field"><label>Contact Type:</label><input class="wm-entry" style="width:50px" value="CMCUST" readonly /><input class="wm-entry" style="width:50px" value="" readonly /></div>
+            <div class="wm-field"><label>Contact Code:</label><input class="wm-entry" style="width:50px" value="CUST01" readonly /><input class="wm-entry" style="width:50px" value="" readonly /></div>
+            <div class="wm-field"><label>Contact Sequence:</label><input class="wm-entry" style="width:50px" value="1" readonly /></div>
+            <div class="wm-field"><label>Date:</label><input class="wm-entry" value="04/02/26" readonly /></div>
+          </fieldset>
+        </div>
+        <div class="wm-toolbar" style="flex-wrap:wrap">
+          <button type="button" class="wm-btn wm-sm">Close</button>
+          <button type="button" class="wm-btn wm-sm">Change</button>
+          <button type="button" class="wm-btn wm-sm">Public File Access</button>
+          <button type="button" class="wm-btn wm-sm">Send To Junk Folder</button>
+          <button type="button" class="wm-btn wm-sm">Send To Pre-Scan</button>
+        </div>
+        <span class="wm-badge">MSCDocument048.clw · Web: DocumentDetail + staff actions API</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

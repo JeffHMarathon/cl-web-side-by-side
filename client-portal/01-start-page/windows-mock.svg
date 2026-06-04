@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="524" height="281" viewBox="0 0 524 281" role="img" aria-label="MSCDocument Start Page mock">
+  <rect width="524" height="281" fill="#ece9d8"/>
+  <rect width="524" height="22" fill="#0078d4"/>
+  <text x="8" y="15" fill="#fff" font-family="Segoe UI" font-size="11">Start Page  Main_StartupWindow (mock)</text>
+  <rect x="3" y="28" width="497" height="79" fill="#f5f5f0" stroke="#888"/>
+  <text x="10" y="42" font-family="Segoe UI" font-size="9" font-weight="bold">Client Documents</text>
+  <rect x="10" y="48" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="22" y="66" font-size="9" font-family="Segoe UI">Client Documents</text>
+  <rect x="10" y="80" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="18" y="98" font-size="9" font-family="Segoe UI">Get Current Account</text>
+  <text x="132" y="48" font-size="9" font-family="Segoe UI">Customer:</text>
+  <text x="168" y="48" font-size="9" font-family="Segoe UI">CUST01</text>
+  <text x="132" y="64" font-size="9" font-family="Segoe UI">Name: Sample Customer</text>
+  <rect x="379" y="46" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="400" y="64" font-size="9" font-family="Segoe UI">Scan Document</text>
+  <rect x="379" y="78" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="392" y="96" font-size="9" font-family="Segoe UI">Upload Document</text>
+  <rect x="9" y="110" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="22" y="128" font-size="9" font-family="Segoe UI">Office Documents</text>
+  <rect x="127" y="110" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="132" y="128" font-size="8" font-family="Segoe UI">Other Contact Docs</text>
+  <rect x="244" y="110" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="248" y="128" font-size="8" font-family="Segoe UI">Open Docs (Pre-Scan)</text>
+  <rect x="10" y="148" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="38" y="166" font-size="9" font-family="Segoe UI">Signature</text>
+  <rect x="244" y="148" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="252" y="166" font-size="9" font-family="Segoe UI">AWS S3 Documents</text>
+  <text x="19" y="210" font-family="Segoe UI" font-size="10" fill="#444">Drag and Drop a document to upload&</text>
+  <rect x="9" y="255" width="113" height="28" fill="#e0e0e0" stroke="#666"/><text x="48" y="273" font-size="9" font-family="Segoe UI">Close</text>
+</svg>
